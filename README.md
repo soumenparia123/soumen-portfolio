@@ -1,8 +1,7 @@
-# Soumen Paria — 3D Developer Portfolio
+ # Soumen Paria | Full-Stack Web Developer
 
-A premium, dark, cinematic developer portfolio built with **React + Vite +
-Tailwind CSS + React Three Fiber** on the frontend, and **Express + MySQL**
-on the backend for the contact form.
+Welcome to my digital space! I am a full-stack developer specializing in building premium, dark-themed, and cinematic  web experiences using **React, Vite, Tailwind CSS, and React Three Fiber**.
+
 
 ---
 
