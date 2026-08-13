@@ -1,0 +1,4 @@
+Place your real resume PDF here, named:
+Soumen-Paria-Resume.pdf
+
+(path is configured in client/src/data/site.js -> RESUME_PATH)

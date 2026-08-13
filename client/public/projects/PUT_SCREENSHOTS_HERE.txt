@@ -1,0 +1,5 @@
+Place real project screenshots here.
+Expected filenames are referenced in client/src/data/projects.js
+(e.g. full-stack-app.jpg, krishak-sathi.jpg, etc.)
+Until a real image is added, the project card automatically
+falls back to a clean placeholder — nothing will look broken.
